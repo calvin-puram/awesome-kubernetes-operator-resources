@@ -49,6 +49,7 @@ A curated list of awesome resources: articles, books, videos about Kubernetes Op
 * [Kubernetes Operator: A Practical Introduction](https://www.linkedin.com/pulse/kubernetes-operator-practical-introduction-bhanu-chaddha/).
 * [Ultimate Guide to Kubernetes Operators](https://komodor.com/learn/kubernetes-operator/).
 * [Build Your Kubernetes Operator with the Right Tool](https://hazelcast.com/blog/build-your-kubernetes-operator-with-the-right-tool/).
+* [Validate Kubernetes custom resources with kubeconform and envtest](https://gist.github.com/uartnet/2c59830b2aaa3b12b1e1988f09165f5b).
 
 
 ## Books
